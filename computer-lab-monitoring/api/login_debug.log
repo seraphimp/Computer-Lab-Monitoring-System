@@ -1,0 +1,17 @@
+[2025-07-26 20:48:43] Input: 
+[2025-07-26 20:48:43] JSON Error: Syntax error
+[2025-07-26 20:49:24] Input: {"student_id":"test123","password":"testpass","pc_number":"PC1","lab_location":"Lab1"}
+[2025-07-26 20:50:11] Input: {"student_id": "2023001", "password": "password123", "pc_number": "PC-01", "lab_location": "Lab-01"}
+[2025-07-26 20:50:35] Input: {"student_id": "2023001", "password": "password123", "pc_number": "PC-01", "lab_location": "Lab-01"}
+[2025-07-26 20:50:41] Input: 
+[2025-07-26 20:50:41] JSON Error: Syntax error
+[2025-07-26 20:50:42] Input: 
+[2025-07-26 20:50:42] JSON Error: Syntax error
+[2025-07-26 20:50:42] Input: 
+[2025-07-26 20:50:42] JSON Error: Syntax error
+[2025-07-26 20:50:42] Input: 
+[2025-07-26 20:50:42] JSON Error: Syntax error
+[2025-07-26 20:50:42] Input: 
+[2025-07-26 20:50:42] JSON Error: Syntax error
+[2025-07-26 20:50:43] Input: 
+[2025-07-26 20:50:43] JSON Error: Syntax error

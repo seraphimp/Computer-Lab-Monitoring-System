@@ -1,0 +1,7 @@
+RAW: {"student_id": "2023001", "password": "password123", "pc_number": "PC-02"}
+PARSED: Array
+(
+    [student_id] => 2023001
+    [password] => password123
+    [pc_number] => PC-02
+)

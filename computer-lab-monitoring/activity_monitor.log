@@ -1,0 +1,350 @@
+[2025-07-17 16:02:41] Application started
+[2025-07-17 16:03:01] Login attempt: 2023001 on PC PC-01
+[2025-07-17 16:03:01] Login response: 200 - {"status":"error","message":"PC is currently in use."}
+[2025-07-17 16:03:03] Failed login attempt 1: PC is currently in use.
+[2025-07-17 16:03:12] Login attempt: 2023001 on PC PC-01
+[2025-07-17 16:03:12] Login response: 200 - {"status":"error","message":"PC is currently in use."}
+[2025-07-17 16:03:14] Failed login attempt 2: PC is currently in use.
+[2025-07-17 16:03:29] Login attempt: 2023001 on PC PC-02
+[2025-07-17 16:03:29] Login response: 200 - {"status":"success","message":"Login successful"}
+[2025-07-17 16:03:30] Starting activity monitoring threads
+[2025-07-17 16:03:30] Successful login: 2023001
+[2025-07-17 16:03:32] Logging activity: system_status - {'cpu_percent': 0.0, 'memory_percent': 71.5, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-control...
+[2025-07-17 16:03:32] Activity log response: 404 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<hr>
+<address>Apach
+[2025-07-17 16:03:32] Failed to log system status: Invalid JSON response
+[2025-07-17 16:03:34] Sending logout request: {'pc_number': 'PC-02'}
+[2025-07-17 16:03:34] Logout response: 200 - {"status":"success","message":"Logout successful"}
+[2025-07-17 16:03:36] Successful logout from PC 
+[2025-07-17 16:04:07] New URLs detected: {'https://ec2-18-97-36-18.compute-1.amazonaws.com', 'https://lb-140-82-114-22-iad.github.com', 'https://ec2-44-209-32-89.compute-1.amazonaws.com', 'https://lb-140-82-112-21-iad.github.com', 'https://ec2-54-199-107-1.ap-northeast-1.compute.amazonaws.com'}
+[2025-07-17 16:04:07] Logging activity: url_visited - https://ec2-18-97-36-18.compute-1.amazonaws.com...
+[2025-07-17 16:04:07] Activity log response: 404 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<hr>
+<address>Apach
+[2025-07-17 16:04:07] Failed to log URL: Invalid JSON response
+[2025-07-17 16:04:07] Logging activity: url_visited - https://lb-140-82-114-22-iad.github.com...
+[2025-07-17 16:04:07] Activity log response: 404 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<hr>
+<address>Apach
+[2025-07-17 16:04:07] Failed to log URL: Invalid JSON response
+[2025-07-17 16:04:07] Logging activity: url_visited - https://ec2-44-209-32-89.compute-1.amazonaws.com...
+[2025-07-17 16:04:07] Activity log response: 404 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<hr>
+<address>Apach
+[2025-07-17 16:04:07] Failed to log URL: Invalid JSON response
+[2025-07-17 16:04:07] Logging activity: url_visited - https://lb-140-82-112-21-iad.github.com...
+[2025-07-17 16:04:07] Activity log response: 404 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<hr>
+<address>Apach
+[2025-07-17 16:04:07] Failed to log URL: Invalid JSON response
+[2025-07-17 16:04:07] Logging activity: url_visited - https://ec2-54-199-107-1.ap-northeast-1.compute.amazonaws.com...
+[2025-07-17 16:04:07] Activity log response: 404 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<hr>
+<address>Apach
+[2025-07-17 16:04:07] Failed to log URL: Invalid JSON response
+[2025-07-17 16:04:11] Login attempt: 2023001 on PC PC-02
+[2025-07-17 16:04:11] Login response: 200 - {"status":"success","message":"Login successful"}
+[2025-07-17 16:04:13] Starting activity monitoring threads
+[2025-07-17 16:04:13] Successful login: 2023001
+[2025-07-17 16:04:15] Logging activity: system_status - {'cpu_percent': 0.0, 'memory_percent': 71.5, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-control...
+[2025-07-17 16:04:16] Activity log response: 404 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<hr>
+<address>Apach
+[2025-07-17 16:04:16] Failed to log system status: Invalid JSON response
+[2025-07-17 16:04:33] Logging activity: system_status - {'cpu_percent': 39.4, 'memory_percent': 71.2, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:04:33] Activity log response: 404 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<hr>
+<address>Apach
+[2025-07-17 16:04:33] Failed to log system status: Invalid JSON response
+[2025-07-17 16:04:43] New URLs detected: {'http://a104-67-189-216.deploy.static.akamaitechnologies.com', 'http://DESKTOP-A3M89M2'}
+[2025-07-17 16:04:43] Logging activity: url_visited - http://a104-67-189-216.deploy.static.akamaitechnologies.com...
+[2025-07-17 16:04:43] Activity log response: 404 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<hr>
+<address>Apach
+[2025-07-17 16:04:43] Failed to log URL: Invalid JSON response
+[2025-07-17 16:04:43] Logging activity: url_visited - http://DESKTOP-A3M89M2...
+[2025-07-17 16:04:43] Activity log response: 404 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<hr>
+<address>Apach
+[2025-07-17 16:04:43] Failed to log URL: Invalid JSON response
+[2025-07-17 16:05:16] Logging activity: system_status - {'cpu_percent': 41.4, 'memory_percent': 72.5, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:05:16] Activity log response: 404 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<hr>
+<address>Apach
+[2025-07-17 16:05:16] Failed to log system status: Invalid JSON response
+[2025-07-17 16:05:17] New URLs detected: {'http://kubernetes.docker.internal'}
+[2025-07-17 16:05:17] Logging activity: url_visited - http://kubernetes.docker.internal...
+[2025-07-17 16:05:17] Activity log response: 404 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<hr>
+<address>Apach
+[2025-07-17 16:05:17] Failed to log URL: Invalid JSON response
+[2025-07-17 16:05:33] Logging activity: system_status - {'cpu_percent': 43.2, 'memory_percent': 71.9, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:05:33] Activity log response: 404 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<hr>
+<address>Apach
+[2025-07-17 16:05:33] Failed to log system status: Invalid JSON response
+[2025-07-17 16:06:16] Logging activity: system_status - {'cpu_percent': 40.7, 'memory_percent': 72.4, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:06:16] Activity log response: 404 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<hr>
+<address>Apach
+[2025-07-17 16:06:16] Failed to log system status: Invalid JSON response
+[2025-07-17 16:06:33] Logging activity: system_status - {'cpu_percent': 47.0, 'memory_percent': 71.8, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:06:33] Activity log response: 404 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<hr>
+<address>Apach
+[2025-07-17 16:06:33] Failed to log system status: Invalid JSON response
+[2025-07-17 16:06:53] New URLs detected: {'https://tk-in-f91.1e100.net'}
+[2025-07-17 16:06:53] Logging activity: url_visited - https://tk-in-f91.1e100.net...
+[2025-07-17 16:06:53] Activity log response: 404 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<hr>
+<address>Apach
+[2025-07-17 16:06:53] Failed to log URL: Invalid JSON response
+[2025-07-17 16:07:16] Logging activity: system_status - {'cpu_percent': 61.4, 'memory_percent': 73.4, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:07:16] Activity log response: 404 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<hr>
+<address>Apach
+[2025-07-17 16:07:16] Failed to log system status: Invalid JSON response
+[2025-07-17 16:07:33] Logging activity: system_status - {'cpu_percent': 59.9, 'memory_percent': 75.2, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:07:33] Activity log response: 404 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<hr>
+<address>Apach
+[2025-07-17 16:07:33] Failed to log system status: Invalid JSON response
+[2025-07-17 16:08:16] Logging activity: system_status - {'cpu_percent': 49.6, 'memory_percent': 70.9, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:08:16] Activity log response: 200 - <br />
+<b>Fatal error</b>:  Uncaught mysqli_sql_exception: Unknown database 'computer_lab_monitoring' in C:\xampp\htdocs\computer-lab-monitoring\api\log_activity.php:12
+Stack trace:
+#0 C:\xampp\htdocs
+[2025-07-17 16:08:16] Failed to log system status: Invalid JSON response
+[2025-07-17 16:08:33] Logging activity: system_status - {'cpu_percent': 37.9, 'memory_percent': 70.3, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:08:33] Activity log response: 200 - <br />
+<b>Fatal error</b>:  Uncaught mysqli_sql_exception: Unknown database 'computer_lab_monitoring' in C:\xampp\htdocs\computer-lab-monitoring\api\log_activity.php:12
+Stack trace:
+#0 C:\xampp\htdocs
+[2025-07-17 16:08:33] Failed to log system status: Invalid JSON response
+[2025-07-17 16:09:16] Logging activity: system_status - {'cpu_percent': 41.0, 'memory_percent': 71.1, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:09:16] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:09:33] Logging activity: system_status - {'cpu_percent': 49.2, 'memory_percent': 71.0, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:09:33] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:09:46] New URLs detected: {'https://ec2-3-233-158-24.compute-1.amazonaws.com'}
+[2025-07-17 16:09:46] Logging activity: url_visited - https://ec2-3-233-158-24.compute-1.amazonaws.com...
+[2025-07-17 16:09:46] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:10:17] Logging activity: system_status - {'cpu_percent': 45.2, 'memory_percent': 70.8, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:10:17] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:10:33] Logging activity: system_status - {'cpu_percent': 47.6, 'memory_percent': 72.5, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:10:33] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:10:43] New URLs detected: {'http://DESKTOP-A3M89M2', 'https://lb-140-82-112-21-iad.github.com', 'https://ec2-52-22-119-135.compute-1.amazonaws.com'}
+[2025-07-17 16:10:43] Logging activity: url_visited - http://DESKTOP-A3M89M2...
+[2025-07-17 16:10:43] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:10:43] Logging activity: url_visited - https://lb-140-82-112-21-iad.github.com...
+[2025-07-17 16:10:43] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:10:43] Logging activity: url_visited - https://ec2-52-22-119-135.compute-1.amazonaws.com...
+[2025-07-17 16:10:43] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:11:17] Logging activity: system_status - {'cpu_percent': 42.4, 'memory_percent': 71.9, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:11:17] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:11:31] New URLs detected: {'http://kubernetes.docker.internal'}
+[2025-07-17 16:11:31] Logging activity: url_visited - http://kubernetes.docker.internal...
+[2025-07-17 16:11:31] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:11:33] Logging activity: system_status - {'cpu_percent': 39.9, 'memory_percent': 72.4, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:11:34] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:12:17] Logging activity: system_status - {'cpu_percent': 49.3, 'memory_percent': 74.7, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:12:17] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:12:34] Logging activity: system_status - {'cpu_percent': 49.4, 'memory_percent': 72.5, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:12:34] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:12:58] New URLs detected: {'https://ec2-3-233-158-26.compute-1.amazonaws.com'}
+[2025-07-17 16:12:58] Logging activity: url_visited - https://ec2-3-233-158-26.compute-1.amazonaws.com...
+[2025-07-17 16:12:58] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:13:17] Logging activity: system_status - {'cpu_percent': 44.8, 'memory_percent': 72.0, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:13:17] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:13:32] New URLs detected: {'https://1.80.190.35.bc.googleusercontent.com'}
+[2025-07-17 16:13:32] Logging activity: url_visited - https://1.80.190.35.bc.googleusercontent.com...
+[2025-07-17 16:13:32] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:13:34] Logging activity: system_status - {'cpu_percent': 43.5, 'memory_percent': 71.1, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:13:34] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:14:06] New URLs detected: {'http://kubernetes.docker.internal'}
+[2025-07-17 16:14:06] Logging activity: url_visited - http://kubernetes.docker.internal...
+[2025-07-17 16:14:06] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:14:17] Logging activity: system_status - {'cpu_percent': 41.0, 'memory_percent': 71.6, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:14:17] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:14:34] Logging activity: system_status - {'cpu_percent': 38.1, 'memory_percent': 70.3, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:14:34] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:14:41] New URLs detected: {'https://ec2-54-249-201-170.ap-northeast-1.compute.amazonaws.com', 'http://DESKTOP-A3M89M2'}
+[2025-07-17 16:14:41] Logging activity: url_visited - https://ec2-54-249-201-170.ap-northeast-1.compute.amazonaws.com...
+[2025-07-17 16:14:41] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:14:41] Logging activity: url_visited - http://DESKTOP-A3M89M2...
+[2025-07-17 16:14:41] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:15:17] Logging activity: system_status - {'cpu_percent': 39.5, 'memory_percent': 70.0, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:15:17] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:15:34] Logging activity: system_status - {'cpu_percent': 44.2, 'memory_percent': 70.6, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:15:34] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:16:17] Logging activity: system_status - {'cpu_percent': 45.6, 'memory_percent': 74.9, 'disk_usage': 77.8, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:16:17] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:16:34] Logging activity: system_status - {'cpu_percent': 44.2, 'memory_percent': 74.1, 'disk_usage': 77.8, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:16:34] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:17:18] Logging activity: system_status - {'cpu_percent': 50.2, 'memory_percent': 76.3, 'disk_usage': 77.8, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:17:18] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:17:34] Logging activity: system_status - {'cpu_percent': 52.8, 'memory_percent': 77.7, 'disk_usage': 77.8, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:17:34] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:18:18] Logging activity: system_status - {'cpu_percent': 48.9, 'memory_percent': 75.2, 'disk_usage': 77.8, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:18:18] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:18:34] Logging activity: system_status - {'cpu_percent': 51.1, 'memory_percent': 75.5, 'disk_usage': 77.8, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:18:34] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:19:12] New URLs detected: {'https://lb-140-82-112-22-iad.github.com', 'http://a184-27-185-93.deploy.static.akamaitechnologies.com', 'https://ec2-52-22-41-97.compute-1.amazonaws.com', 'https://ec2-52-192-15-20.ap-northeast-1.compute.amazonaws.com'}
+[2025-07-17 16:19:12] Logging activity: url_visited - https://lb-140-82-112-22-iad.github.com...
+[2025-07-17 16:19:12] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:19:12] Logging activity: url_visited - http://a184-27-185-93.deploy.static.akamaitechnologies.com...
+[2025-07-17 16:19:12] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:19:12] Logging activity: url_visited - https://ec2-52-22-41-97.compute-1.amazonaws.com...
+[2025-07-17 16:19:12] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:19:12] Logging activity: url_visited - https://ec2-52-192-15-20.ap-northeast-1.compute.amazonaws.com...
+[2025-07-17 16:19:12] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:19:19] Logging activity: system_status - {'cpu_percent': 51.5, 'memory_percent': 75.2, 'disk_usage': 77.8, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:19:19] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:19:34] Logging activity: system_status - {'cpu_percent': 52.8, 'memory_percent': 73.8, 'disk_usage': 77.8, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:19:35] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:20:20] Logging activity: system_status - {'cpu_percent': 58.5, 'memory_percent': 74.4, 'disk_usage': 77.8, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:20:20] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:20:35] Logging activity: system_status - {'cpu_percent': 52.1, 'memory_percent': 74.9, 'disk_usage': 77.8, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:20:35] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:20:56] New URLs detected: {'https://xx-fbcdn-shv-01-atl3.fbcdn.net', 'https://lb-140-82-114-22-iad.github.com', 'http://DESKTOP-A3M89M2'}
+[2025-07-17 16:20:56] Logging activity: url_visited - https://xx-fbcdn-shv-01-atl3.fbcdn.net...
+[2025-07-17 16:20:56] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:20:56] Logging activity: url_visited - https://lb-140-82-114-22-iad.github.com...
+[2025-07-17 16:20:56] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:20:56] Logging activity: url_visited - http://DESKTOP-A3M89M2...
+[2025-07-17 16:20:56] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:21:20] Logging activity: system_status - {'cpu_percent': 40.4, 'memory_percent': 74.8, 'disk_usage': 77.8, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:21:20] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:21:35] Logging activity: system_status - {'cpu_percent': 41.6, 'memory_percent': 75.2, 'disk_usage': 77.8, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:21:35] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:21:44] New URLs detected: {'https://ec2-44-224-210-178.us-west-2.compute.amazonaws.com', 'https://a23-38-105-17.deploy.static.akamaitechnologies.com'}
+[2025-07-17 16:21:44] Logging activity: url_visited - https://ec2-44-224-210-178.us-west-2.compute.amazonaws.com...
+[2025-07-17 16:21:44] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:21:44] Logging activity: url_visited - https://a23-38-105-17.deploy.static.akamaitechnologies.com...
+[2025-07-17 16:21:44] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:21:45] Sending logout request: {'pc_number': 'PC-02'}
+[2025-07-17 16:21:45] Logout response: 200 - {"status":"success","message":"Logout successful"}
+[2025-07-17 16:21:47] Successful logout from PC 
+[2025-07-17 16:36:07] Login attempt: 2023001 on PC PC-02
+[2025-07-17 16:36:07] Login response: 200 - {"status":"success","message":"Login successful"}
+[2025-07-17 16:36:09] Starting activity monitoring threads
+[2025-07-17 16:36:09] Successful login: 2023001
+[2025-07-17 16:36:09] Logging activity: system_status - {'cpu_percent': 0.0, 'memory_percent': 65.9, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-control...
+[2025-07-17 16:36:10] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:36:31] New URLs detected: {'https://edge-star-shv-01-mnl1.facebook.com', 'https://ec2-54-186-144-93.us-west-2.compute.amazonaws.com', 'https://ec2-34-227-36-214.compute-1.amazonaws.com', 'https://ec2-176-34-53-12.ap-northeast-1.compute.amazonaws.com', 'https://edge-dgw-shv-02-mnl3.facebook.com', 'https://mnl08s02-in-f10.1e100.net', 'https://edge-z-p3-shv-01-mnl1.facebook.com', 'http://DESKTOP-A3M89M2'}
+[2025-07-17 16:36:31] Logging activity: url_visited - https://edge-star-shv-01-mnl1.facebook.com...
+[2025-07-17 16:36:31] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:36:31] Logging activity: url_visited - https://ec2-54-186-144-93.us-west-2.compute.amazonaws.com...
+[2025-07-17 16:36:31] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:36:31] Logging activity: url_visited - https://ec2-34-227-36-214.compute-1.amazonaws.com...
+[2025-07-17 16:36:31] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:36:31] Logging activity: url_visited - https://ec2-176-34-53-12.ap-northeast-1.compute.amazonaws.com...
+[2025-07-17 16:36:31] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:36:31] Logging activity: url_visited - https://edge-dgw-shv-02-mnl3.facebook.com...
+[2025-07-17 16:36:31] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:36:31] Logging activity: url_visited - https://mnl08s02-in-f10.1e100.net...
+[2025-07-17 16:36:31] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:36:31] Logging activity: url_visited - https://edge-z-p3-shv-01-mnl1.facebook.com...
+[2025-07-17 16:36:31] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:36:31] Logging activity: url_visited - http://DESKTOP-A3M89M2...
+[2025-07-17 16:36:31] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:37:10] Logging activity: system_status - {'cpu_percent': 41.6, 'memory_percent': 66.3, 'disk_usage': 77.9, 'running_apps': ['', 'xampp-contro...
+[2025-07-17 16:37:10] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:37:26] Sending logout request: {'pc_number': 'PC-02'}
+[2025-07-17 16:37:26] Logout response: 200 - {"status":"success","message":"Logout successful"}
+[2025-07-17 16:37:30] New URLs detected: {'https://mnl08s01-in-f14.1e100.net', 'https://46.191.207.35.bc.googleusercontent.com'}
+[2025-07-17 16:37:30] Logging activity: url_visited - https://mnl08s01-in-f14.1e100.net...
+[2025-07-17 16:37:30] Activity log response: 200 - {"status":"success"}
+[2025-07-17 16:37:30] Logging activity: url_visited - https://46.191.207.35.bc.googleusercontent.com...
+[2025-07-17 16:37:30] Activity log response: 200 - {"status":"success"}
+[2025-07-17 17:17:34] Successful logout from PC 

@@ -1,0 +1,942 @@
+
+
+Received request: 2025-07-17 10:08:16
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2075
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 49.6, "memory_percent": 70.9, "disk_usage": 77.9, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "audiodg.exe", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "SearchFilterHost.exe", "SearchProtocolHost.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:08:16.669838"}, "timestamp": "2025-07-17T16:08:16.670921"}
+
+
+Received request: 2025-07-17 10:08:33
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2075
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 37.9, "memory_percent": 70.3, "disk_usage": 77.9, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "audiodg.exe", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "SearchFilterHost.exe", "SearchProtocolHost.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:08:33.606328"}, "timestamp": "2025-07-17T16:08:33.607311"}
+
+
+Received request: 2025-07-17 10:09:16
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2025
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 41.0, "memory_percent": 71.1, "disk_usage": 77.9, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "audiodg.exe", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:09:16.863791"}, "timestamp": "2025-07-17T16:09:16.864871"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:09:33
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2025
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 49.2, "memory_percent": 71.0, "disk_usage": 77.9, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "audiodg.exe", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:09:33.752662"}, "timestamp": "2025-07-17T16:09:33.754337"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:09:46
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 182
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://ec2-3-233-158-24.compute-1.amazonaws.com", "timestamp": "2025-07-17T16:09:46.140215"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:10:17
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2025
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 45.2, "memory_percent": 70.8, "disk_usage": 77.9, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "audiodg.exe", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:10:17.072236"}, "timestamp": "2025-07-17T16:10:17.073272"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:10:33
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2025
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 47.6, "memory_percent": 72.5, "disk_usage": 77.9, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "audiodg.exe", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:10:33.891977"}, "timestamp": "2025-07-17T16:10:33.892732"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:10:43
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 156
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "http://DESKTOP-A3M89M2", "timestamp": "2025-07-17T16:10:43.696464"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:10:43
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 173
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://lb-140-82-112-21-iad.github.com", "timestamp": "2025-07-17T16:10:43.730017"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:10:43
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 183
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://ec2-52-22-119-135.compute-1.amazonaws.com", "timestamp": "2025-07-17T16:10:43.744259"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:11:17
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2025
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 42.4, "memory_percent": 71.9, "disk_usage": 77.9, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "audiodg.exe", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:11:17.227333"}, "timestamp": "2025-07-17T16:11:17.229195"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:11:31
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 167
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "http://kubernetes.docker.internal", "timestamp": "2025-07-17T16:11:31.618370"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:11:33
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2025
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 39.9, "memory_percent": 72.4, "disk_usage": 77.9, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "audiodg.exe", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:11:33.989168"}, "timestamp": "2025-07-17T16:11:33.990359"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:12:17
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2025
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 49.3, "memory_percent": 74.7, "disk_usage": 77.9, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "audiodg.exe", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:12:17.364860"}, "timestamp": "2025-07-17T16:12:17.366205"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:12:34
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2025
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 49.4, "memory_percent": 72.5, "disk_usage": 77.9, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "audiodg.exe", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:12:34.117850"}, "timestamp": "2025-07-17T16:12:34.118985"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:12:58
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 182
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://ec2-3-233-158-26.compute-1.amazonaws.com", "timestamp": "2025-07-17T16:12:58.176600"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:13:17
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2010
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 44.8, "memory_percent": 72.0, "disk_usage": 77.9, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:13:17.494205"}, "timestamp": "2025-07-17T16:13:17.495371"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:13:32
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 178
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://1.80.190.35.bc.googleusercontent.com", "timestamp": "2025-07-17T16:13:32.121035"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:13:34
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2010
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 43.5, "memory_percent": 71.1, "disk_usage": 77.9, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:13:34.331266"}, "timestamp": "2025-07-17T16:13:34.332087"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:14:06
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 167
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "http://kubernetes.docker.internal", "timestamp": "2025-07-17T16:14:06.154528"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:14:17
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2010
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 41.0, "memory_percent": 71.6, "disk_usage": 77.9, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:14:17.589547"}, "timestamp": "2025-07-17T16:14:17.593558"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:14:34
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2010
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 38.1, "memory_percent": 70.3, "disk_usage": 77.9, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:14:34.488320"}, "timestamp": "2025-07-17T16:14:34.489793"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:14:41
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 197
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://ec2-54-249-201-170.ap-northeast-1.compute.amazonaws.com", "timestamp": "2025-07-17T16:14:41.191462"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:14:41
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 156
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "http://DESKTOP-A3M89M2", "timestamp": "2025-07-17T16:14:41.242634"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:15:17
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2010
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 39.5, "memory_percent": 70.0, "disk_usage": 77.9, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:15:17.758798"}, "timestamp": "2025-07-17T16:15:17.759665"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:15:34
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2060
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 44.2, "memory_percent": 70.6, "disk_usage": 77.9, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "SearchFilterHost.exe", "SearchProtocolHost.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:15:34.616100"}, "timestamp": "2025-07-17T16:15:34.617058"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:16:17
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2076
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 45.6, "memory_percent": 74.9, "disk_usage": 77.8, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "SearchFilterHost.exe", "SearchProtocolHost.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "WmiPrvSE.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:16:17.901785"}, "timestamp": "2025-07-17T16:16:17.902902"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:16:34
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2076
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 44.2, "memory_percent": 74.1, "disk_usage": 77.8, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "SearchFilterHost.exe", "SearchProtocolHost.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "WmiPrvSE.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:16:34.686674"}, "timestamp": "2025-07-17T16:16:34.687815"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:17:18
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2076
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 50.2, "memory_percent": 76.3, "disk_usage": 77.8, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "SearchFilterHost.exe", "SearchProtocolHost.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "WmiPrvSE.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:17:18.030250"}, "timestamp": "2025-07-17T16:17:18.041024"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:17:34
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2060
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 52.8, "memory_percent": 77.7, "disk_usage": 77.8, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "SearchFilterHost.exe", "SearchProtocolHost.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:17:34.790782"}, "timestamp": "2025-07-17T16:17:34.791813"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:18:18
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2036
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 48.9, "memory_percent": 75.2, "disk_usage": 77.8, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "SearchProtocolHost.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:18:18.138279"}, "timestamp": "2025-07-17T16:18:18.139076"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:18:34
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2060
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 51.1, "memory_percent": 75.5, "disk_usage": 77.8, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "SearchFilterHost.exe", "SearchProtocolHost.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:18:34.910094"}, "timestamp": "2025-07-17T16:18:34.911144"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:19:12
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 173
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://lb-140-82-112-22-iad.github.com", "timestamp": "2025-07-17T16:19:12.874751"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:19:12
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 192
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "http://a184-27-185-93.deploy.static.akamaitechnologies.com", "timestamp": "2025-07-17T16:19:12.896228"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:19:12
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 181
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://ec2-52-22-41-97.compute-1.amazonaws.com", "timestamp": "2025-07-17T16:19:12.909788"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:19:12
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 195
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://ec2-52-192-15-20.ap-northeast-1.compute.amazonaws.com", "timestamp": "2025-07-17T16:19:12.923486"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:19:19
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2030
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 51.5, "memory_percent": 75.2, "disk_usage": 77.8, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "AggregatorHost.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "SearchFilterHost.exe", "SearchProtocolHost.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:19:19.906923"}, "timestamp": "2025-07-17T16:19:19.907611"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:19:34
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2030
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 52.8, "memory_percent": 73.8, "disk_usage": 77.8, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "AggregatorHost.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "SearchFilterHost.exe", "SearchProtocolHost.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:19:34.986983"}, "timestamp": "2025-07-17T16:19:34.987778"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:20:20
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2060
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 58.5, "memory_percent": 74.4, "disk_usage": 77.8, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "SearchFilterHost.exe", "SearchProtocolHost.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:20:20.052306"}, "timestamp": "2025-07-17T16:20:20.053334"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:20:35
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2076
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 52.1, "memory_percent": 74.9, "disk_usage": 77.8, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "SearchFilterHost.exe", "SearchProtocolHost.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "WmiPrvSE.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:20:35.121839"}, "timestamp": "2025-07-17T16:20:35.122941"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:20:56
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 172
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://xx-fbcdn-shv-01-atl3.fbcdn.net", "timestamp": "2025-07-17T16:20:56.537186"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:20:56
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 173
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://lb-140-82-114-22-iad.github.com", "timestamp": "2025-07-17T16:20:56.603432"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:20:56
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 156
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "http://DESKTOP-A3M89M2", "timestamp": "2025-07-17T16:20:56.620765"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:21:20
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2026
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 40.4, "memory_percent": 74.8, "disk_usage": 77.8, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "WmiPrvSE.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:21:20.128955"}, "timestamp": "2025-07-17T16:21:20.133807"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:21:35
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2026
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 41.6, "memory_percent": 75.2, "disk_usage": 77.8, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "WmiPrvSE.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:21:35.252064"}, "timestamp": "2025-07-17T16:21:35.253268"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:21:44
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 192
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://ec2-44-224-210-178.us-west-2.compute.amazonaws.com", "timestamp": "2025-07-17T16:21:44.615576"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:21:44
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 192
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://a23-38-105-17.deploy.static.akamaitechnologies.com", "timestamp": "2025-07-17T16:21:44.654109"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:36:10
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2024
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 0.0, "memory_percent": 65.9, "disk_usage": 77.9, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "audiodg.exe", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:36:09.757047"}, "timestamp": "2025-07-17T16:36:09.924391"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:36:31
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 176
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://edge-star-shv-01-mnl1.facebook.com", "timestamp": "2025-07-17T16:36:31.292365"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:36:31
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 191
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://ec2-54-186-144-93.us-west-2.compute.amazonaws.com", "timestamp": "2025-07-17T16:36:31.347440"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:36:31
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 183
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://ec2-34-227-36-214.compute-1.amazonaws.com", "timestamp": "2025-07-17T16:36:31.375054"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:36:31
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 195
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://ec2-176-34-53-12.ap-northeast-1.compute.amazonaws.com", "timestamp": "2025-07-17T16:36:31.397330"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:36:31
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 175
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://edge-dgw-shv-02-mnl3.facebook.com", "timestamp": "2025-07-17T16:36:31.412979"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:36:31
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 167
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://mnl08s02-in-f10.1e100.net", "timestamp": "2025-07-17T16:36:31.428008"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:36:31
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 176
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://edge-z-p3-shv-01-mnl1.facebook.com", "timestamp": "2025-07-17T16:36:31.441245"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:36:31
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 156
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "http://DESKTOP-A3M89M2", "timestamp": "2025-07-17T16:36:31.455461"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:37:10
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 2025
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "system_status", "data": {"cpu_percent": 41.6, "memory_percent": 66.3, "disk_usage": 77.9, "running_apps": ["", "xampp-control.exe", "spoolsv.exe", "python.exe", "OneDrive.exe", "explorer.exe", "AdobeNotificationClient.exe", "msedge.exe", "IntelCpHeciSvc.exe", "SecurityHealthSystray.exe", "UserOOBEBroker.exe", "services.exe", "DSDFunctionKeyCtlService.exe", "sihost.exe", "jhi_service.exe", "RMService.exe", "SchedulerService.exe", "cmd.exe", "Creative Cloud.exe", "MemCompression", "audiodg.exe", "AggregatorHost.exe", "node.exe", "dasHost.exe", "Creative Cloud Helper.exe", "CompPkgSrv.exe", "RuntimeBroker.exe", "SynTPEnh.exe", "ShellExperienceHost.exe", "Code.exe", "figma_agent.exe", "conhost.exe", "dwm.exe", "AdobeIPCBroker.exe", "ONENOTEM.EXE", "igfxCUIService.exe", "chrome.exe", "AgentService.exe", "NisSrv.exe", "fontdrvhost.exe", "csrss.exe", "E_YATILUE.EXE", "helper.exe", "wininit.exe", "pet.exe", "CoreSync.exe", "LockApp.exe", "intelliphp.ls.exe", "MsMpEng.exe", "SDXHelper.exe", "FileCoAuth.exe", "smss.exe", "igfxEM.exe", "dllhost.exe", "SystemSettings.exe", "Adobe Crash Processor.exe", "winlogon.exe", "wlanext.exe", "Creative Cloud UI Helper.exe", "mysqld.exe", "lsass.exe", "SecurityHealthService.exe", "IntelCpHDCPSvc.exe", "System Idle Process", "System", "MoUsoCoreWorker.exe", "CCXProcess.exe", "utweb.exe", "ApplicationFrameHost.exe", "SynTPHelper.exe", "httpd.exe", "OfficeClickToRun.exe", "Registry", "powershell.exe", "RstMwService.exe", "MpDefenderCoreService.exe", "WMIRegistrationService.exe", "StartMenuExperienceHost.exe", "Video.UI.exe", "dynabookSystemService.exe", "devsense.php.ls.exe", "taskhostw.exe", "SynTPEnhService.exe", "wslservice.exe", "svchost.exe", "SearchApp.exe", "SearchIndexer.exe", "ctfmon.exe", "AdobeUpdateService.exe", "Adobe Desktop Service.exe", "LsaIso.exe", "OneApp.IGCC.WinService.exe", "TextInputHost.exe"], "timestamp": "2025-07-17T16:37:10.664528"}, "timestamp": "2025-07-17T16:37:10.665549"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:37:30
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 167
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://mnl08s01-in-f14.1e100.net", "timestamp": "2025-07-17T16:37:30.836421"}
+Data inserted successfully
+
+
+Received request: 2025-07-17 10:37:30
+Headers: Array
+(
+    [Host] => localhost
+    [User-Agent] => python-requests/2.32.3
+    [Accept-Encoding] => gzip, deflate
+    [Accept] => */*
+    [Connection] => keep-alive
+    [Content-Type] => application/json
+    [Content-Length] => 180
+)
+
+POST data: {"student_id": "2023001", "pc_number": "PC-02", "activity_type": "url_visited", "data": "https://46.191.207.35.bc.googleusercontent.com", "timestamp": "2025-07-17T16:37:30.891890"}
+Data inserted successfully
